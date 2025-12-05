@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Halaman Beranda Portofolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .bg-animated-gradient {
+        background-size: 200% 200%;
+        animation: gradient-animation 15s ease infinite;
+    }
+    @keyframes gradient-animation {
+        0% {
+            background-position: 0% 50%;
+        }
+        50% {
+            background-position: 100% 50%;
+        }
+        100% {
+            background-position: 0% 50%;
+        }
+    }
+  </style>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#BB8588",
+            "secondary-beige": "#D8AF8F",
+            "background-light": "#EFEBCE",
+            "text-olive": "#A3A380",
+            "highlight-gold": "#D7CE93",
+            "gradient-color": "#D8A48F",
+          },
+          fontFamily: {
+            "display": ["Spline Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "1.5rem",
+            "xl": "2rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden bg-animated-gradient bg-gradient-to-br from-primary via-secondary-beige via-40% to-background-light">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-6xl flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/30 px-6 sm:px-10 py-4">
+<div class="flex items-center gap-4 text-white">
+<div class="size-8 text-white">
+<svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 21c-1.33 0-2.58-.2-3.75-.58a9.92 9.92 0 0 1-3.4-1.72 10.02 10.02 0 0 1-2.4-2.85A10.05 10.05 0 0 1 1.5 12c0-1.8.48-3.5 1.35-5 .42-.72.93-1.39 1.52-2 .59-.6 1.25-1.12 2-1.52.82-.42 1.7-.75 2.63-.98C10.08 2.2 11.02 2 12 2c1.33 0 2.58.2 3.75.58a9.92 9.92 0 0 1 3.4 1.72c.86.73 1.59 1.63 2.15 2.65.2.35.38.72.53 1.1.28.73.47 1.5.57 2.3.06.5.1 1 .1 1.5s-.04 1-.1 1.5c-.1.8-.29 1.57-.57 2.3a10.07 10.07 0 0 1-2.68 3.75 9.92 9.92 0 0 1-3.4 1.72C14.58 20.8 13.33 21 12 21Zm-7.5-9c0 1.25.33 2.42.92 3.45.6.98 1.43 1.81 2.45 2.45.98.6 2.1.95 3.25.95s2.27-.35 3.25-.95c1.02-.64 1.85-1.47 2.45-2.45.6-.98.92-2.15.92-3.45 0-1.03-.23-2.02-.68-2.92-.5-.9-1.2-1.68-2.05-2.3-.9-.6-1.95-.95-3.07-.95s-2.17.35-3.07.95c-.85.62-1.55 1.4-2.05 2.3-.45.9-.68 1.89-.68 2.92Z"></path>
+<path d="M12 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2Zm-3.5-2c.6-1.5 2-2.5 3.5-2.5s2.9 1 3.5 2.5c.2.5.4 1 .4 1.5 0 2.1-1.7 3.8-3.9 3.8s-3.9-1.7-3.9-3.8c0-.5.2-1 .4-1.5Z"></path>
+<path d="M12 2s-.75 3.5-2.5 5.5C8 9 7 9.5 7 9.5s3.5-1 5-3c1.5-2 2.5-4.5 2.5-4.5S13.5 5.5 12 7c-1.5 1.5-2.5 2.5-2.5 2.5s3.5-.5 5-2.5c1.5-2 2.5-5 2.5-5s-3.5 3.5-5 5c-1.5 1.5-2.5 2.5-2.5 2.5S14.5 8 16 6.5c1.5-1.5 2.5-4.5 2.5-4.5s-3 4-4.5 5.5C12.5 9 12 9 12 9s-1-2-2.5-3.5S7 2 7 2s3 4 4.5 5.5c.3.3.5.5.5.5Z"></path>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Lotus Design</h2>
+</div>
+<div class="hidden sm:flex flex-1 justify-end">
+<div class="flex items-center gap-6">
+<a class="text-white text-sm font-medium leading-normal hover:text-white/80 transition-colors" href="#home">Home</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-white/80 transition-colors" href="#about">About Me</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-white/80 transition-colors" href="#works">My Works</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-white/80 transition-colors" href="#articles">Creative Musings</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-white/80 transition-colors" href="#contact">Contact</a>
+</div>
+</div>
+<div class="sm:hidden">
+<button class="text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main id="home" class="flex-grow">
+<div class="@container">
+<div class="flex flex-col gap-8 px-4 py-16 @[50rem]:flex-row-reverse @[50rem]:items-center">
+<div class="w-full flex justify-center items-center @[50rem]:w-1/2">
+<img class="w-full max-w-md h-auto rounded-lg object-cover aspect-square" data-alt="A stylized, artistic illustration of a pink lotus flower against a soft background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZdsfwguqD-WuaWKJSYTGwtcvS7k-z4OCXD5Jh9moNo7VrS53XCMuxSFjo6zvZrpTi4xGjRYuXN1LQ5XuJwVgDivO2oHHxCMSumM8zDOuNbLNylCEtgHOjFv9HZIAQ05ueEIM5AZnMyfaBR_fki_asQBIRRSzWmrDzriC5pVdZYztx9-Sxd-4iBYn8ZVZzB-YoKKzguq7h-YPpdtbA9f36D3JQB_fdoE0Abz81Xip6Wql93XFMHgCdWp_NTceA1vLdEzsJd9dbsEyb"/>
+</div>
+<div class="flex flex-col gap-6 text-left @[50rem]:w-1/2 @[50rem]:gap-8">
+<div class="flex flex-col gap-2">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[30rem]:text-5xl">Designing with Purpose and Petals</h1>
+<h2 class="text-white/80 text-base font-normal leading-normal @[30rem]:text-lg">A passionate young artist and college student majoring in visual communication design, creating beautiful and intuitive art experience.</h2>
+</div>
+<a href="../halaman_portofolio_proyek_2/code.html" class="flex min-w-[84px] max-w-sm cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">See My Work</span>
+</a>
+</div>
+</div>
+</div>
+<h2 class="text-white text-2xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-10">Latest Creations</h2>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-4 p-4">
+<div class="bg-cover bg-center flex flex-col gap-3 rounded-lg justify-end p-4 aspect-[4/5] relative overflow-hidden group" data-alt="Abstract design for a wellness app branding project">
+<div class="absolute inset-0 bg-secondary-beige/80">
+<img alt="project image" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="../nirmana titik1.jpeg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<p class="text-white text-lg font-bold leading-tight relative z-10">Nirmana Titik 1</p>
+</div>
+<div class="bg-cover bg-center flex flex-col gap-3 rounded-lg justify-end p-4 aspect-[4/5] relative overflow-hidden group" data-alt="User interface design for an e-commerce website">
+<div class="absolute inset-0 bg-secondary-beige/80">
+<img alt="project image" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="../nirmanakertas1.jpeg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<p class="text-white text-lg font-bold leading-tight relative z-10">Nirmana Kertas 1</p>
+</div>
+<div class="bg-cover bg-center flex flex-col gap-3 rounded-lg justify-end p-4 aspect-[4/5] relative overflow-hidden group" data-alt="Mobile app design for a plant care application">
+<div class="absolute inset-0 bg-secondary-beige/80">
+<img alt="project image" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="../nirmanatriadik1.jpeg"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+<p class="text-white text-lg font-bold leading-tight relative z-10">Nirmana Triadik 1</p>
+</div>
+</div>
+<section id="about" class="px-4 py-16 md:py-24">
+  <div class="grid grid-cols-1 gap-12 md:grid-cols-5 md:gap-16">
+    <div class="md:col-span-3">
+      <div class="relative">
+        <div class="absolute -top-4 -left-4 size-16 rounded-full bg-white/20"></div>
+        <div class="absolute -bottom-4 -right-4 size-24 rounded-lg bg-white/30"></div>
+        <img class="relative w-full rounded-xl aspect-[4/3] object-cover" data-alt="A stylized, artistic portrait of a female designer with lotus flower illustrations overlaid on the image." src="../1.jpeg"/>
+      </div>
+    </div>
+    <div class="md:col-span-2">
+      <h2 class="text-white text-3xl font-bold tracking-tight">Tentang Saya</h2>
+      <div class="mt-6 space-y-4 text-base leading-relaxed text-white/80">
+        <p>Selamat datang di dunia kreatif saya! Saya adalah seorang desainer multidisiplin yang bersemangat dalam memadukan seni, fungsionalitas, dan narasi yang kuat. Bagi saya, desain bukan hanya tentang estetika, tetapi tentang menciptakan koneksi emosional dan memberikan solusi yang intuitif.</p>
+        <p>Filosofi saya terinspirasi dari bunga lotus: tumbuh dari tantangan untuk menghasilkan sesuatu yang indah dan bermakna. Saya percaya pada desain yang berpusat pada manusia, kolaborasi yang erat, dan keberanian untuk bereksperimen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="px-4 py-16 md:py-24">
+  <h2 class="text-white text-2xl font-bold leading-tight tracking-[-0.015em] mb-8">My Works</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div class="flex flex-col bg-white/20 backdrop-blur-md rounded-lg p-6 group transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:bg-white/30">
+      <div class="relative aspect-square overflow-hidden rounded-md mb-4">
+        <img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A pink and blue gradient design on a phone screen showing a user interface concept." src="../nirmana titik1.jpeg"/>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-2">Nirmana Titik</h3>
+      <p class="text-sm text-white/80 leading-relaxed">Nirmana titik, mata kuliah nirmana, 16 Desember. Yang dibuat dengan drawing pen dengan presisi dan rapi. Berukuran 22 cm kali 22 cm.</p>
+    </div>
+    <div class="flex flex-col bg-white/20 backdrop-blur-md rounded-lg p-6 group transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:bg-white/30">
+      <div class="relative aspect-square overflow-hidden rounded-md mb-4">
+        <img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A cafe interior with branding elements, including menus and coffee cups, featuring a lotus logo." src="../nirmanatitik2.jpeg"/>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-2">Nirmana Titik</h3>
+      <p class="text-sm text-white/80 leading-relaxed">Nirmana titik, mata kuliah nirmana, 16 September. Yang dibuat dengan drawing pen dengan pola simetris dan rapi. Berukuran 22 cm kali 22 cm.</p>
+    </div>
+    <div class="flex flex-col bg-white/20 backdrop-blur-md rounded-lg p-6 group transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:bg-white/30">
+      <div class="relative aspect-square overflow-hidden rounded-md mb-4">
+        <img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A collection of beautifully illustrated floral wedding invitations." src="../nirmanatriadik1.jpeg"/>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-2">Nirmana Triadik</h3>
+      <p class="text-sm text-white/80 leading-relaxed">Nirmana triadik, mata kuliah nirmana, 22 Oktober. Yang dibuat dengan cat akrilik 3 warna primer (merah, kuning, biru). Berukuran 22 cm kali 22 cm.</p>
+    </div>
+    <div class="flex flex-col bg-white/20 backdrop-blur-md rounded-lg p-6 group transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:bg-white/30">
+      <div class="relative aspect-square overflow-hidden rounded-md mb-4">
+        <img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Website design for a yoga studio displayed on a laptop screen." src="../nirmanatriadik2.jpeg"/>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-2">Nirmana Triadik</h3>
+      <p class="text-sm text-white/80 leading-relaxed">Nirmana triadik, mata kuliah nirmana, 22 Oktober. Yang dibuat dengan cat akrilik 3 warna sekunder (oranye, ungu, hijau). Berukuran 22 cm kali 22 cm.</p>
+    </div>
+    <div class="flex flex-col bg-white/20 backdrop-blur-md rounded-lg p-6 group transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:bg-white/30">
+      <div class="relative aspect-square overflow-hidden rounded-md mb-4">
+        <img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Elegant packaging design for an organic skincare product line." src="../nirmanakertas1.jpeg"/>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-2">Nirmana Kertas</h3>
+      <p class="text-sm text-white/80 leading-relaxed">Nirmana kertas, mata kuliah nirmana, 5 November. Yang dibuat dengan 16 lapis kertas yasmin  yang dipotong sesuai bentuk satu persatu. Berukuran 20 cm kali 20 cm.</p>
+    </div>
+    <div class="flex flex-col bg-white/20 backdrop-blur-md rounded-lg p-6 group transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:bg-white/30">
+      <div class="relative aspect-square overflow-hidden rounded-md mb-4">
+        <img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A flatlay of branding materials, including business cards and letterheads." src="../nirmanakertas2.jpeg"/>
+      </div>
+      <h3 class="text-xl font-bold text-white mb-2">Nirmana Kertas</h3>
+      <p class="text-sm text-white/80 leading-relaxed">Nirmana kertas, mata kuliah nirmana, 5 November. Yang dibuat dengan 16 lapis kertas yasmin  yang dipotong sesuai bentuk satu persatu. Berukuran 20 cm kali 20 cm.</p>
+    </div>
+  </div>
+</section>
+
+<section id="articles" class="px-4 py-16 md:py-24">
+  <h2 class="text-white text-2xl font-bold leading-tight tracking-[-0.015em] mb-8">Creative Musings</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    <div class="rounded-lg bg-white/20 backdrop-blur-md p-6">
+      <p class="text-white/80 text-sm font-medium leading-normal">Creative Process</p>
+      <p class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">Pengalaman Teknologi Informasi</p>
+      <p id="home-article1-desc" class="text-white/80 text-base leading-relaxed mt-2">Dari SD saya sudah mulai mengenal dan belajar dalam bidang teknologi, meskipun masih dalam bentuk yang sederhana.</p>
+      <span id="home-article1-desc-full" class="hidden">Dari SD saya sudah mulai mengenal dan belajar dalam bidang teknologi, meskipun masih dalam bentuk yang sederhana. Meski saya bukan orang yang merasa memiliki bakat alami dalam teknologi informasi, keinginan saya untuk memahami dan menguasai bidang ini cukup besar. Saya terus berusaha belajar, mencoba hal-hal baru, dan mengembangkan kemampuan yang saya miliki sedikit demi sedikit. Memasuki bangku SMA, saya semakin sering berkegiatan dalam ranah desain grafis, terutama menggunakan Canva untuk membuat berbagai jenis karya seperti poster, presentasi (PPT), dan infografis. Selain itu, pada mata pelajaran Informatika, saya juga mendapat kesempatan belajar dasar-dasar coding, penggunaan Microsoft Office, serta teknik pembuatan presentasi yang baik menggunakan PowerPoint. Ketika berkuliah dan mengikuti mata kuliah PTI, kemampuan saya semakin berkembang melalui berbagai proyek, seperti membuat poster film, merancang slide presentasi, membuat game sederhana, hingga mencoba mendesain tampilan web. Semua pengalaman ini membuat saya semakin yakin bahwa teknologi adalah bidang yang ingin terus saya jelajahi dan kembangkan.</span>
+      <button id="home-article1-readmore" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-5 bg-primary text-white text-sm font-bold leading-normal hover:opacity-90 transition-opacity mt-3"><span class="truncate">Continue Reading</span></button>
+    </div>
+    <div class="rounded-lg bg-white/20 backdrop-blur-md p-6">
+      <p class="text-white/80 text-sm font-medium leading-normal">Personal Growth</p>
+      <p class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">Perjalanan Seni Saya</p>
+      <p id="home-article2-desc" class="text-white/80 text-base leading-relaxed mt-2">Saya sudah menyukai kegiatan menggambar sejak kecil, bahkan jauh sebelum saya memahami bahwa seni dapat menjadi sebuah keterampilan yang terus dikembangkan.</p>
+      <span id="home-article2-desc-full" class="hidden">Saya sudah menyukai kegiatan menggambar sejak kecil, bahkan jauh sebelum saya memahami bahwa seni dapat menjadi sebuah keterampilan yang terus dikembangkan. Ketertarikan itu mendorong saya untuk mengikuti beberapa les, baik di dalam maupun di luar sekolah, demi memperdalam kemampuan dan mengenal berbagai teknik menggambar. Pada kelas 5 SD, saya mulai mencoba menggambar digital untuk pertama kalinya, sebuah pengalaman baru yang membuka wawasan saya tentang dunia seni modern. Sejak saat itu, saya terus berlatih menggambar baik secara manual maupun digital, sambil bereksperimen dengan berbagai media seperti cat, krayon, dan alat gambar lainnya.</span>
+      <button id="home-article2-readmore" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-5 bg-primary text-white text-sm font-bold leading-normal hover:opacity-90 transition-opacity mt-3"><span class="truncate">Continue Reading</span></button>
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var btn1 = document.getElementById('home-article1-readmore');
+  var desc1 = document.getElementById('home-article1-desc');
+  var full1 = document.getElementById('home-article1-desc-full');
+  if (btn1 && desc1 && full1) {
+    var short1 = desc1.textContent.trim();
+    btn1.setAttribute('data-expanded', 'false');
+    btn1.addEventListener('click', function() {
+      var expanded = btn1.getAttribute('data-expanded') === 'true';
+      var labelEl = btn1.querySelector('span');
+      if (expanded) {
+        desc1.textContent = short1;
+        if (labelEl) labelEl.textContent = 'Continue Reading';
+        btn1.setAttribute('data-expanded', 'false');
+      } else {
+        desc1.textContent = full1.textContent;
+        if (labelEl) labelEl.textContent = 'Read Less';
+        btn1.setAttribute('data-expanded', 'true');
+      }
+    });
+  }
+
+  var btn2 = document.getElementById('home-article2-readmore');
+  var desc2 = document.getElementById('home-article2-desc');
+  var full2 = document.getElementById('home-article2-desc-full');
+  if (btn2 && desc2 && full2) {
+    var short2 = desc2.textContent.trim();
+    var originalLabel2 = (btn2.querySelector('span')?.textContent || 'Continue Reading');
+    btn2.setAttribute('data-expanded', 'false');
+    btn2.addEventListener('click', function() {
+      var expanded2 = btn2.getAttribute('data-expanded') === 'true';
+      var labelEl2 = btn2.querySelector('span');
+      if (expanded2) {
+        desc2.textContent = short2;
+        if (labelEl2) labelEl2.textContent = originalLabel2;
+        btn2.setAttribute('data-expanded', 'false');
+      } else {
+        desc2.textContent = full2.textContent;
+        if (labelEl2) labelEl2.textContent = 'Read Less';
+        btn2.setAttribute('data-expanded', 'true');
+      }
+    });
+  }
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var submit = document.getElementById('contact-submit');
+  var email = document.getElementById('contact-email');
+  var message = document.getElementById('contact-message');
+  if (submit && email && message) {
+    submit.addEventListener('click', function() {
+      var e = encodeURIComponent(email.value.trim());
+      var m = encodeURIComponent(message.value.trim());
+      var mailto = 'mailto:g.karennina142.@gmail.com?subject=Website%20Contact%20from%20' + e + '&body=' + m;
+      window.location.href = mailto;
+    });
+  }
+});
+</script>
+
+  <section id="contact" class="px-4 py-16 md:py-24">
+    <h2 class="text-white text-2xl font-bold leading-tight tracking-[-0.015em] mb-4">Mulai Kolaborasi</h2>
+    <p class="text-white/80 text-lg mb-8 max-w-md">Untuk diskusi lebih lanjut, proposal proyek, atau sekadar menyapa, kirimkan email Anda ke:</p>
+    <div class="inline-block bg-white rounded-full py-3 px-6 border border-white/50">
+      <a class="text-lg font-semibold text-text-olive hover:text-white transition-colors" href="mailto:g.karennina142.@gmail.com">g.karennina142.@gmail.com</a>
+    </div>
+    <div class="mt-8 max-w-md">
+      <form id="contact-form" class="space-y-4">
+        <div>
+          <label for="contact-email" class="block text-white/80 text-sm font-medium">Email</label>
+          <input id="contact-email" type="email" required placeholder="nama@domain.com" class="mt-2 w-full rounded-md bg-white/90 text-text-olive px-4 py-3 border border-white/50 focus:outline-none focus:ring-2 focus:ring-primary"/>
+        </div>
+        <div>
+          <label for="contact-message" class="block text-white/80 text-sm font-medium">Pesan</label>
+          <textarea id="contact-message" required rows="4" placeholder="Tuliskan pesan Anda..." class="mt-2 w-full rounded-md bg-white/90 text-text-olive px-4 py-3 border border-white/50 focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+        </div>
+        <button id="contact-submit" type="button" class="flex min-w-[96px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-5 bg-primary text-white text-sm font-bold leading-normal hover:opacity-90 transition-opacity">Kirim</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+<footer class="flex flex-col gap-8 px-5 py-16 text-center border-t border-solid border-white/30 mt-16 @container">
+<div class="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-10">
+<a class="text-white hover:text-white/80 transition-colors text-base font-normal leading-normal" href="mailto:g.karennina142.@gmail.com">g.karennina142.@gmail.com</a>
+<div class="flex justify-center gap-6">
+<a class="text-white hover:text-white/80 transition-colors" href="#">
+<span class="material-symbols-outlined">brush</span>
+</a>
+<a class="text-white hover:text-white/80 transition-colors" href="#">
+<span class="material-symbols-outlined">sports_basketball</span>
+</a>
+<a class="text-white hover:text-white/80 transition-colors" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+<a class="text-white hover:text-white/80 transition-colors" href="#">
+<span class="material-symbols-outlined">work</span>
+</a>
+</div>
+</div>
+<p class="text-white/70 text-sm font-normal leading-normal">2025 Lotus Design. All Rights Reserved.</p>
+</footer>
+</div>
+</div>
+</div>
+</div></body></html>
